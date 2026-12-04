@@ -47,3 +47,5 @@ if conflicts(board) == 0:
     print("Solution Found!")
 else:
     print("Solution Not Found!")
+print("MRIDULA SUBHASH RAIKAR")
+print("1WA24CS175")
