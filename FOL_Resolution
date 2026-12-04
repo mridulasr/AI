@@ -66,3 +66,5 @@ for num, action, result in steps:
     print(f" ⇒ {result}\n")
 
 print("Contradiction reached ⇒ Therefore, John likes Peanuts is TRUE.\n")
+print("MRIDULA SUBHASH RAIKAR")
+print("1WA24CS175")
